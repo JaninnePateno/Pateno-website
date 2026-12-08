@@ -2,13 +2,14 @@
 "Arbee's Bakeshop"
 Color Palette:
 #B5121B - Primary Red
-#8FOD15 - Dark Red
+#8F0D15 - Dark Red
 #F7F4F2 - Cream (Background)
 #FFFFFF - White
 #333333 - Dark Gray (Text)
 Fonts: Playfair Display (Headings), Poppins (Body)
 */
 
+/* ===== RESET AND BASE STYLES (body, headings) ===== */
 * {
     margin: 0;
     padding: 0;
@@ -23,6 +24,7 @@ body {
 h1, h2, h3 {
     font-family: 'Playfair Display', serif;
 }
+/* ===== HEADER AND NAVIGATION (sticky red header, logo, menu) ===== */
 #home {
     background-color: #B5121B;
     color: #FFFFFF;
@@ -68,7 +70,7 @@ nav ul {
     gap: 18px;
     flex-wrap: wrap;
 }
-nav a{
+nav a {
     color: #FFFFFF;
     text-decoration: none;
     font-size: 16px;
@@ -78,9 +80,7 @@ nav a:hover {
     color: #F7F4F2;
     text-decoration: underline;
 }
-a[href^="#"] {
-    cursor: pointer;
-}
+/* ===== HERO SECTION (image on the left, welcome text on the right) ===== */
 .hero {
     display: flex;
     align-items: center;
@@ -119,6 +119,7 @@ a[href^="#"] {
     font-size: 17px;
     padding: 14px 28px;
 }
+/* ===== BUTTONS (red rounded button with hover effect) ===== */
 .btn {
     display: inline-block;
     background-color: #B5121B;
@@ -133,6 +134,7 @@ a[href^="#"] {
     background-color: #8F0D15;
     transform: scale(1.10);
 }
+/* ===== SECTION HEADINGS, ABOUT US, HIGHLIGHTS ===== */
 section h2 {
     color: #B5121B;
     text-align: center;
@@ -146,12 +148,13 @@ section h2 {
     padding: 40px 20px;
     text-align: center;
 }
+/* ===== CARDS (Why Choose Us and Products) ===== */
 .card-container {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 20px;
-    margin-top:20px;
+    margin-top: 20px;
 }
 .card {
     background-color: #FFFFFF;
@@ -179,10 +182,12 @@ section h2 {
     transform: scale(1.05);
     z-index: 2;
 }
+/* ===== SECTION SPACING (gallery, branches, promotions, contact) ===== */
 .gallery, .branches, .promotions, .contact {
     padding: 40px 20px;
     text-align: center;
 }
+/* ===== BRANCHES (map image and branch info) ===== */
 .branch-container {
     display: flex;
     align-items: center;
@@ -195,7 +200,7 @@ section h2 {
     border-radius: 10px;
     box-shadow: 0 2px 5px #333333;
 }
-.branch-image{
+.branch-image {
     flex: 1;
 }
 .branch-image img {
@@ -219,6 +224,7 @@ section h2 {
 .branch-info p {
     margin: 10px 0;
 }
+/* ===== PROMOTIONS AND UPDATES (promo cards) ===== */
 .promotion-container {
     display: flex;
     justify-content: center;
@@ -254,8 +260,9 @@ section h2 {
 }
 .featured-promo {
     background-color: #FFFFFF;
-    border-top: 5px solid #8F0D15
+    border-top: 5px solid #8F0D15;
 }
+/* ===== PRODUCT GALLERY (photos and product names) ===== */
 .gallery-grid {
     display: flex;
     flex-wrap: wrap;
@@ -287,14 +294,16 @@ section h2 {
     transform: scale(1.05);
     z-index: 2;
 }
+/* ===== SHARED PARAGRAPH STYLE (all sections) ===== */
 section p {
     max-width: 800px;
     margin: 10px auto;
 }
+/* ===== CONTACT US (call button) ===== */
 .contact-button {
     margin-top: 25px;
 }
-.contact-button .btn{
+.contact-button .btn {
     font-weight: 600;
     transition: 0.3s ease;
 }
@@ -302,6 +311,7 @@ section p {
     background-color: #8F0D15;
     transform: scale(1.10);
 }
+/* ===== FOOTER ===== */
 footer {
     background-color: #8F0D15;
     color: #FFFFFF;
@@ -313,11 +323,13 @@ footer p {
     margin: 5px 0;
     font-size: 14px;
 }
+/* ===== DESKTOP: scroll offset so sticky header does not cover sections ===== */
 @media (min-width: 601px) {
     section {
         scroll-margin-top: 140px;
     }
 }
+/* ===== RESPONSIVE: MOBILE (600px and below) ===== */
 @media (max-width: 600px) {
     #home {
         position: static;
@@ -328,7 +340,7 @@ footer p {
     .logo {
         width: 110px;
     }
-    nav a{
+    nav a {
         font-size: 12px;
     }
     nav ul {
@@ -341,13 +353,13 @@ footer p {
         padding: 35px 20px;
         gap: 25px;
     }
-    .hero img{
+    .hero img {
         height: 280px;
     }
     .hero-content {
         text-align: center;
     }
-    .hero-content h1{
+    .hero-content h1 {
         font-size: 32px;
     }
     .hero-content p {
